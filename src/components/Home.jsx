@@ -1,10 +1,9 @@
 import React from "react";
 import { Link } from "react-scroll";
 import { motion } from "framer-motion";
-import { FaNode, FaGithub, FaLinkedin } from "react-icons/fa";
-import { SiExpress, SiMongodb, SiTypescript } from "react-icons/si";
+import { FaNode, FaGithub, FaLinkedin, FaAws, FaChartBar } from "react-icons/fa";
+import { SiTypescript, SiFastapi } from "react-icons/si";
 import { FaReact } from "react-icons/fa6";
-import { IoLogoJavascript } from "react-icons/io5";
 import { ReactTyped } from "react-typed";
 import photo from "../assets/panda-cutout.png";
 import Resume from "../assets/Avinash-Singh-Resume.pdf";
@@ -13,12 +12,12 @@ import SectionDivider from "./SectionDivider";
 import { getSectionColor } from "../theme/sectionColors";
 
 const stack = [
-  { Icon: IoLogoJavascript, name: "JavaScript", color: "#F7DF1E" },
   { Icon: SiTypescript, name: "TypeScript", color: "#3178C6" },
   { Icon: FaReact, name: "React", color: "#61DAFB" },
   { Icon: FaNode, name: "Node", color: "#83CD29" },
-  { Icon: SiExpress, name: "Express", color: "#E8E8E8" },
-  { Icon: SiMongodb, name: "MongoDB", color: "#47A248" },
+  { Icon: SiFastapi, name: "FastAPI", color: "#009688" },
+  { Icon: FaAws, name: "AWS", color: "#FF9900" },
+  { Icon: FaChartBar, name: "Power BI", color: "#F2C811" },
 ];
 
 const container = {

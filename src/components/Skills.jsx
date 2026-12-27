@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaAws } from "react-icons/fa";
+import { FaAws, FaChartBar } from "react-icons/fa";
+import { MdBarChart, MdDashboard } from "react-icons/md";
 import {
   SiJavascript,
   SiTypescript,
@@ -20,7 +21,8 @@ import {
   SiRedis,
   SiGit,
   SiDocker,
-  SiPostman,
+  SiCloudflare,
+  SiD3,
   SiSelenium,
   SiLocust,
   SiApachejmeter,
@@ -69,6 +71,17 @@ const GROUPS = [
     ],
   },
   {
+    title: "Data Visualization",
+    blurb: "Custom visuals, charts and BI",
+    accent: "#F2C811",
+    items: [
+      { name: "Power BI", Icon: FaChartBar, color: "#F2C811" },
+      { name: "D3.js", Icon: SiD3, color: "#F9A03C" },
+      { name: "ApexCharts", Icon: MdBarChart, color: "#008FFB" },
+      { name: "Dashboards", Icon: MdDashboard, color: "#5A86F0" },
+    ],
+  },
+  {
     title: "Databases",
     blurb: "Relational, document and embedded",
     accent: "#47A248",
@@ -87,7 +100,7 @@ const GROUPS = [
       { name: "Git", Icon: SiGit, color: "#F05032" },
       { name: "Docker", Icon: SiDocker, color: "#4BA6F5" },
       { name: "AWS", Icon: FaAws, color: "#FF9900" },
-      { name: "Postman", Icon: SiPostman, color: "#FF6C37" },
+      { name: "Cloudflare", Icon: SiCloudflare, color: "#F38020" },
     ],
   },
   {
@@ -131,8 +144,9 @@ function Skills() {
         </Reveal>
         <Reveal delay={0.05}>
           <p className="text-cream/65 leading-relaxed max-w-2xl -mt-2">
-            Grouped by where each piece sits in a system, from the language in
-            the editor down to the database and the pipeline that ships it.
+            Grouped by where each piece sits in a system — languages, UI,
+            APIs, Power BI visuals, data stores, and the cloud pipeline that
+            ships it.
           </p>
         </Reveal>
 

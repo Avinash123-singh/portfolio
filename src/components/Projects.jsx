@@ -5,49 +5,78 @@ import SectionDivider from "./SectionDivider";
 import Reveal from "./Reveal";
 import { getSectionColor } from "../theme/sectionColors";
 
-// Flat timeline. ChorKaun and Fake Answer Party sit right after Decision Pulse AI.
 const projects = [
   {
     title: "Pulse QA",
     description:
-      "A test automation platform that makes test creation approachable through record-and-playback, cutting out most manual scripting. It runs cases across multiple devices and platforms for broader coverage, and uses AI-driven stability so tests adapt to UI changes instead of turning flaky. Runs are monitored live, with failures surfaced the moment they happen alongside suggested fixes, and parallel execution keeps whole suites fast.",
-    tech: ["React", "Vite", "Selenium", "Cucumber", "BrowserStack", "CI/CD"],
+      "A test automation platform with a React front end for drag-and-drop test-case building and script editing, paired with Java-based backend, web, and mobile execution engines. A chat-based AI assistant analyses test runs and surfaces corrective actions. It supports regression, smoke, and sanity suites across web and mobile, with parallel execution and CI/CD integration to cut cycle time, containerised with Docker and deployed on AWS ECS with Fargate.",
+    tech: ["React", "Material UI", "dnd-kit", "CodeMirror", "FastAPI", "Java", "MongoDB", "Docker", "AWS"],
   },
   {
-    title: "Load Testing",
+    title: "Load Testing Platform",
     description:
-      "Performance testing for Power BI reporting, using JMeter, k6 and Locust to simulate concurrent users and confirm the system held up under real demand. Custom load profiles reproduced spike, soak and stress patterns, while API monitoring tracked response times for DAX queries and filter applications. That combination pinpointed the bottlenecks — slow-loading visuals and expensive DAX — and made the optimisation work targeted rather than speculative.",
-    tech: ["JMeter", "k6", "Locust", "React", "Power BI"],
+      "A full-stack platform to configure, run, and monitor load and UI tests from the browser. It auto-generates Locust scripts per project and runs them asynchronously with retry and stop controls, then parses per-endpoint metrics — request and failure counts, response times, requests/sec — into MongoDB for an ApexCharts reporting dashboard. Selenium- and Katalon-driven UI testing covers regression, smoke, and sanity checks, with JWT-based user, project, and invite management on AWS EC2 and Secrets Manager.",
+    tech: ["FastAPI", "MongoDB", "React", "Vite", "ApexCharts", "Locust", "Selenium", "Katalon", "JWT", "AWS"],
   },
   {
     title: "Decision Pulse AI",
     description:
-      "An analytics platform with natural-language querying, so users could generate charts and insights through a chat interface rather than a query builder. A drag-and-drop dashboarding layer removed the need for developer involvement entirely, and ML models ran underneath to surface trends, anomalies and outliers automatically. It also recommended KPIs based on dataset structure and business context, and embedded into other web apps through an iFrame or SDK.",
-    tech: ["React", "Node.js", "NLP", "ML Models", "Embedded Analytics"],
+      "An AI-powered analytics product with a chat interface that generates charts and insights from data using natural language. Drag-and-drop dashboards sit on top of ML models that detect anomalies, trends, and outliers. It suggests relevant KPIs from the dataset schema and business domain, embeds into other web apps through an iFrame or SDK, and is protected on AWS with Cloudflare WAF and DDoS protection.",
+    tech: ["AI/ML", "NLP", "iFrame/SDK", "AWS", "Cloudflare"],
   },
   {
-    title: "ChorKaun",
+    title: "Custom Power BI Visuals",
     description:
-      "A real-time, four-player web game built around the classic Raja · Mantri · Chor · Sipahi format. Players create a room, share a six-digit code and play live, with role reveals, a host-controlled round flow, an in-game leaderboard and a push-to-talk voice mode. React and Vite on the front, Express, Socket.IO and SQLite behind it, packaged as a single Docker image so the frontend, API and WebSockets all run behind one URL.",
-    tech: ["TypeScript", "React", "Express", "Socket.IO", "SQLite", "Docker"],
+      "Interactive Power BI visuals built with TypeScript, D3.js, and the Power BI Visuals API for retail, pricing, and supply chain analytics. The set includes a price elasticity heatmap, a promo projection chart for sales and brand-awareness planning, cohort analysis with configurable groupings, and Sankey plus supply-chain charts with interactive filtering and tooltips.",
+    tech: ["TypeScript", "D3.js", "Power BI Visuals API"],
   },
   {
-    title: "Fake Answer Party",
+    title: "Healthcare App",
     description:
-      "An online bluffing party game in the spirit of Fibbage — players submit fake answers to fool each other, scoring points both for correct guesses and successful bluffs. Rooms and voting run in real time over Socket.IO, with a React and Vite frontend, a Node and Express backend, and PostgreSQL via Supabase storing questions and player history across game modes like Fake News, Logo Challenge and World Trivia.",
-    tech: ["React", "Material UI", "Express", "Socket.IO", "PostgreSQL", "Supabase"],
+      "A patient-provider communication platform for secure messaging, appointment scheduling, and operational coordination across web and mobile. REST APIs in Node.js and Python sit on PostgreSQL, containerised and deployed on AWS ECS with Fargate and EC2 behind a load balancer. Stripe consultation payments use PaymentIntents and webhooks; Lambda, SNS, and SES handle scheduling and notifications. Patient data is protected with Secrets Manager, CloudFront signed URLs, Cloudflare WAF, and role-based authentication.",
+    tech: ["Node.js", "Python", "React", "PostgreSQL", "Stripe", "Redis", "AWS", "Cloudflare"],
+  },
+  {
+    title: "SchedAssist SaaS",
+    description:
+      "An end-to-end clinic management portal with live appointment scheduling, automated WhatsApp/SMS reminders, dynamic per-clinic theming, and chatbot workflows that lifted administrative productivity by 40%. Real-time booking prevents double-booking; Stripe subscription billing handles plan activation, failed payments, and cancellations through webhooks. Node.js REST APIs with Redis caching, deployed on AWS with CI/CD.",
+    tech: ["React", "Node.js", "PostgreSQL", "Redis", "Stripe", "WhatsApp", "SMS", "AWS"],
+  },
+  {
+    title: "E-commerce Website",
+    description:
+      "A responsive online store covering landing, contact, thank-you, and career pages, plus shop and admin flows with user login sessions. Product image upload includes file-type checks, forms are protected against CSRF, and JWT-protected CRUD APIs were built in Node.js, Express, and MongoDB and tested in Postman.",
+    tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "MongoDB", "EJS", "JWT"],
+  },
+  {
+    title: "Personal Portfolio",
+    description:
+      "This site — a responsive single-page portfolio with animated sections, smooth-scroll navigation, and a resume download. An in-browser assistant answers questions about the work from a custom knowledge base, with optional spoken replies and microphone input through the Web Speech API. The contact form is validated, with a backup submission endpoint, and the site is deployed to GitHub Pages.",
+    tech: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Web Speech API", "GitHub Pages"],
   },
   {
     title: "Doctor Management System",
     description:
-      "An appointment platform built on a centralised Express and Node.js server, written with modern ES6 throughout and documented in Postman so the API stayed usable by the rest of the team. The React front end handled booking flows for patients, while Twilio and Microsoft Teams integrations in the Node backend covered appointment notifications and clinician communication.",
-    tech: ["Node.js", "Express", "React", "Twilio", "MS Teams", "Postman"],
+      "A healthcare appointment system with a centralised Express backend and a React front end, documented and tested in Postman. Twilio and Microsoft Teams are wired in for appointment communication and notifications.",
+    tech: ["Node.js", "Express", "React", "Twilio", "Microsoft Teams", "Postman"],
   },
   {
-    title: "Room Rental Website",
+    title: "Question Game",
     description:
-      "A rental marketplace where I built the APIs and the accompanying unit test suite, handling Firestore API development in Node.js and the React front end on top. Owners could list rooms with photographs, pricing and availability windows, while renters filtered by location and budget and sent booking requests without leaving the site. Firestore security rules and role-based access kept listing and enquiry data scoped to the right accounts, and the test suite covered the booking and availability paths so double-bookings could not slip through.",
-    tech: ["React", "Node.js", "Firestore", "Unit Testing"],
+      "Fake Answer Party — a real-time multiplayer bluffing game. Multiple game modes run on a server-authoritative flow: create room, join, submit, vote, results. An AI-assisted question generator scales the question bank. React and Vite on the front, Express and Socket.IO for live rooms, PostgreSQL via Supabase, deployed on Vercel and Railway/Render.",
+    tech: ["React", "Vite", "Express", "Socket.IO", "PostgreSQL", "Supabase"],
+  },
+  {
+    title: "ChorKaun",
+    description:
+      "A real-time multiplayer card game with room-based play, six-digit join codes, rejoin after disconnect, public matchmaking, and a persistent leaderboard. In-game push-to-talk voice sits on top of React, Express, Socket.IO, and SQLite, containerised with Docker and deployed live on Render.",
+    tech: ["React", "Vite", "Express", "Socket.IO", "SQLite", "Docker", "Render"],
+  },
+  {
+    title: "Currency Converter",
+    description:
+      "A responsive multi-currency converter with real-time exchange rates and input validation, built in React with a public exchange-rate API and CSS Flexbox.",
+    tech: ["React", "Exchange-rate API", "CSS", "Flexbox"],
   },
 ];
 

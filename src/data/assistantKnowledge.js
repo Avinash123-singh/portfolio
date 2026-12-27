@@ -15,7 +15,7 @@ const LINKEDIN = "https://www.linkedin.com/in/avinash-singh-b67b5116b/";
 export const QUICK_QUESTIONS = [
   "What has he built?",
   "What's his tech stack?",
-  "Tell me about ChorKaun",
+  "Tell me about Pulse QA",
   "Is he available for hire?",
 ];
 
@@ -54,11 +54,18 @@ export const TOPICS = [
     id: "about",
     keywords: ["who is avinash", "who are you talking about", "about avinash", "about him", "tell me about him", "his background", "background", "introduce", "introduction", "bio", "profile"],
     answer:
-      "Avinash Singh is a full-stack engineer working primarily in JavaScript and TypeScript. In practice that means Node and Express services, WebSocket layers for anything real-time, and data modelled in MongoDB, PostgreSQL or SQLite — with React front ends on top.\n\nWhat makes his background a little different from a standard front-end profile is how much of it is infrastructure and quality work: real-time multiplayer backends, AI-assisted analytics tooling, QA automation platforms and load testing against production-scale traffic. He has spent a lot of time on the side of software where failures show up as stack traces rather than misaligned buttons, which is why he tends to start from error paths and logging rather than the happy case.",
+      "Avinash Singh is a Software Development Engineer with 5+ years building and shipping web platforms across healthcare, SaaS, test automation, and AI-powered analytics. He works the full feature lifecycle — UI, API, and database design through cloud deployment and production troubleshooting.\n\nStrong in React and TypeScript on the front; Node.js, Python, Express, and FastAPI on the back; PostgreSQL, MongoDB, and Redis for data. He deploys containerised services with Docker and CI/CD on AWS (ECS, Fargate, EC2, Lambda), secured with Secrets Manager and Cloudflare. Applied-AI work includes a chat assistant for test analysis, natural-language-to-chart analytics, and ML-based anomaly detection — plus Stripe, WhatsApp/SMS, custom Power BI visuals with D3.js, and real-time multiplayer apps.",
     actions: [
       { type: "scroll", to: "about", label: "Read the full background" },
       seeProjects,
     ],
+  },
+  {
+    id: "experience",
+    keywords: ["experience", "work history", "career", "argus", "bi hub", "ramy", "employer", "company", "job history", "years"],
+    answer:
+      "About 5+ years across three roles:\n\n• Full Stack Engineer at Argus Systems (Sep 2023 – Nov 2026) — test-automation, load-testing, and AI analytics platforms; FastAPI and MongoDB; Power BI custom visuals; AWS ECS/Fargate/EC2 with Cloudflare.\n• Software Development Engineer at BI Hub Solution, remote (Dec 2021 – Aug 2023) — healthcare and clinic products with Node.js, Python, React, PostgreSQL; Stripe, WhatsApp/SMS; AWS ECS, Fargate, EC2, Lambda.\n• Software Engineer at Ramy Infotech, Noida (Apr 2021 – Nov 2021) — responsive UIs, front-end performance, and APIs for an e-commerce site.",
+    actions: [seeProjects, { type: "scroll", to: "about", label: "Read the background" }],
   },
   {
     id: "approach",
@@ -69,17 +76,17 @@ export const TOPICS = [
   },
   {
     id: "location",
-    keywords: ["where is he", "where are you", "location", "based", "city", "country", "timezone", "time zone", "remote", "relocate"],
+    keywords: ["where is he", "where are you", "location", "based", "city", "country", "timezone", "time zone", "remote", "relocate", "ghazipur"],
     answer:
-      "He's based in India and works with distributed teams, so remote collaboration is the norm rather than the exception. For specifics on timezone overlap, on-site availability or relocation, it's best to ask him directly — he'll give you a straight answer.",
+      "He's based in Ghazipur, Uttar Pradesh, India, and has worked with distributed teams — including a remote role at BI Hub Solution — so remote collaboration is the norm rather than the exception. For specifics on timezone overlap, on-site availability or relocation, it's best to ask him directly.",
     actions: [seeContact],
   },
   {
     id: "education",
-    keywords: ["education", "degree", "college", "university", "studied", "qualification", "certification", "graduate"],
+    keywords: ["education", "degree", "college", "university", "studied", "qualification", "certification", "graduate", "lpu", "lovely"],
     answer:
-      "Education and certification details aren't listed on this page — that's one for Avinash directly. What I can tell you is what he's actually shipped: real-time multiplayer platforms, an AI-assisted analytics product, appointment and rental systems, and QA and performance automation used against production workloads.",
-    actions: [seeContact, seeProjects],
+      "Bachelor of Technology in Computer Science and Engineering from Lovely Professional University, Phagwara, Punjab (2017 – 2021), CGPA 7. What he has shipped since then is on this page: healthcare and clinic SaaS, test automation, load testing, AI analytics, Power BI visuals, and real-time multiplayer games.",
+    actions: [seeProjects, seeContact],
   },
 
   // ------------------------------------------------------------------- skills
@@ -87,77 +94,87 @@ export const TOPICS = [
     id: "skills",
     keywords: ["skills", "skill", "tech stack", "stack", "technologies", "technology", "tools", "languages", "what does he know", "what can he do", "expertise", "toolkit"],
     answer:
-      "His toolkit breaks into six areas:\n\n• Languages — JavaScript, TypeScript, HTML5, CSS3\n• Frontend — React, Tailwind CSS, Vite, Material UI\n• Backend — Node.js, Express, Socket.IO, REST and JWT auth\n• Databases — MongoDB, PostgreSQL, SQLite, Firebase/Firestore\n• DevOps — Git, Docker, GitHub Actions, Postman\n• Testing and QA — Selenium, Cucumber, JMeter, k6\n\nThat list isn't aspirational — every item appears in the projects below. ChorKaun alone covers TypeScript, React, Express, Socket.IO, SQLite, Docker and Nginx.",
+      "His toolkit, as used in shipped work:\n\n• Languages — JavaScript, TypeScript, Python, HTML5, CSS3\n• Frontend — React, Redux, Vite, Tailwind CSS, Material UI, Bootstrap\n• Backend — Node.js, Express, FastAPI, REST APIs, Socket.IO, JWT\n• Data visualisation — Power BI Visuals API, D3.js, ApexCharts\n• Databases — MongoDB, PostgreSQL, SQLite, Supabase, Redis\n• Cloud and DevOps — AWS (ECS, Fargate, EC2, Lambda, S3, SES, SNS, CloudFront, Secrets Manager), Cloudflare, Docker, CI/CD\n• Testing — Locust, JMeter, k6, Selenium, Katalon, Postman\n• Integrations — Stripe, WhatsApp/SMS, Twilio, Microsoft Teams, WordPress",
     actions: [seeSkills, seeProjects],
   },
   {
     id: "frontend",
-    keywords: ["react", "frontend", "front end", "front-end", "ui", "user interface", "tailwind", "css", "material ui", "mui", "vite", "component"],
+    keywords: ["react", "frontend", "front end", "front-end", "ui", "user interface", "tailwind", "css", "material ui", "mui", "vite", "component", "d3"],
     answer:
-      "React is his main front-end tool, usually with Vite for the build and Tailwind for styling — Fake Answer Party also uses Material UI for its component layer. ChorKaun's front end is written in TypeScript, so typed props and API contracts are familiar territory rather than something to be introduced.\n\nThe interesting front-end work in his projects is mostly state under pressure: keeping four players' game views consistent over a WebSocket connection, handling reconnects, and making sure a dropped socket doesn't leave the UI showing a stale round.",
-    actions: [seeSkills, { type: "ask", query: "Tell me about ChorKaun", label: "See a real example" }],
+      "React and TypeScript are his main front-end tools, usually with Vite for the build. Pulse QA uses Material UI, dnd-kit, and CodeMirror for drag-and-drop test building and script editing. This portfolio uses Tailwind and Framer Motion. Custom Power BI visuals are TypeScript plus D3.js against the Power BI Visuals API.\n\nThe interesting front-end work is often state under pressure: keeping multiplayer game views consistent over Socket.IO, handling reconnects, and making sure a dropped socket doesn't leave the UI showing a stale round.",
+    actions: [seeSkills, { type: "ask", query: "Tell me about Pulse QA", label: "See a real example" }],
   },
   {
     id: "backend",
-    keywords: ["backend", "back end", "back-end", "node", "nodejs", "node js", "express", "api", "apis", "rest", "server", "microservice", "jwt", "auth", "authentication"],
+    keywords: ["backend", "back end", "back-end", "node", "nodejs", "node js", "express", "fastapi", "python", "api", "apis", "rest", "server", "jwt", "auth", "authentication"],
     answer:
-      "Node and Express are the backbone of his server work — REST APIs documented in Postman, JWT-based auth, and WebSocket layers where the product needs live state. He's built centralised API servers for appointment booking, Firestore-backed APIs for a rental marketplace, and game servers holding authoritative round state for multiple concurrent rooms.\n\nA representative example: ChorKaun's backend is Express plus Socket.IO with better-sqlite3 for storage, packaged so the API, WebSocket layer and static frontend all serve from one origin behind Nginx — which sidesteps a whole category of CORS and cookie problems in production.",
+      "Node, Express, Python, and FastAPI are the backbone of his server work — REST APIs, JWT-based access, asynchronous background jobs with retry and stop controls, and WebSocket layers where the product needs live state.\n\nPulse QA and the load-testing platform sit on FastAPI and MongoDB. Healthcare and SchedAssist use Node.js and Python APIs on PostgreSQL. ChorKaun's backend is Express plus Socket.IO with SQLite, packaged so the API, WebSocket layer, and static frontend all serve from one origin.",
     actions: [seeSkills, seeProjects],
   },
   {
     id: "realtime",
     keywords: ["socket", "socket io", "socketio", "websocket", "web socket", "real time", "realtime", "live", "multiplayer", "concurrent"],
     answer:
-      "Real-time is probably his most distinctive area. Both of his personal projects are multiplayer systems built on Socket.IO: room creation with shareable join codes, server-authoritative round flow, live leaderboards, presence handling, and reconnect logic so a dropped connection doesn't kill a game in progress. ChorKaun even layers push-to-talk voice on top.\n\nThe hard parts there aren't the sockets themselves — they're deciding what the server owns versus the client, handling a host who disconnects mid-round, and making sure late joiners receive consistent state.",
+      "Real-time is a distinctive personal-project area. Both ChorKaun and Question Game (Fake Answer Party) are multiplayer systems on Socket.IO: room creation with shareable join codes, server-authoritative round flow, live leaderboards, presence handling, and reconnect logic so a dropped connection doesn't kill a game in progress. ChorKaun also layers push-to-talk voice and public matchmaking.\n\nThe hard parts aren't the sockets themselves — they're deciding what the server owns versus the client, handling a host who disconnects mid-round, and making sure late joiners receive consistent state.",
     actions: [
       { type: "ask", query: "Tell me about ChorKaun", label: "ChorKaun in detail" },
-      { type: "ask", query: "Tell me about Fake Answer Party", label: "Fake Answer Party" },
+      { type: "ask", query: "Tell me about Question Game", label: "Question Game" },
     ],
   },
   {
     id: "databases",
-    keywords: ["database", "databases", "db", "mongodb", "mongo", "postgres", "postgresql", "sql", "sqlite", "firebase", "firestore", "supabase", "schema", "data model"],
+    keywords: ["database", "databases", "db", "mongodb", "mongo", "postgres", "postgresql", "sql", "sqlite", "supabase", "redis", "schema", "data model"],
     answer:
-      "He picks the database to fit the problem rather than defaulting to one:\n\n• SQLite (via better-sqlite3) in ChorKaun — synchronous, embedded, zero network hop, ideal for game state that ships inside a single container.\n• PostgreSQL through Supabase in Fake Answer Party — relational questions, players and history across several game modes.\n• MongoDB for document-shaped application data.\n• Firestore in the Room Rental platform, with security rules and role-based access scoping listings and enquiries to the right accounts.\n\nThe pattern is that storage choice follows deployment and access shape, which is a more useful instinct than knowing any one engine deeply.",
+      "He picks the database to fit the problem rather than defaulting to one:\n\n• MongoDB for Pulse QA and the load-testing platform (test runs, per-endpoint metrics).\n• PostgreSQL for healthcare and clinic SaaS, and via Supabase in Question Game.\n• SQLite in ChorKaun — embedded, zero network hop, ideal for game state inside a single container.\n• Redis for caching on SchedAssist and the healthcare app.\n\nStorage choice follows deployment and access shape.",
     actions: [seeSkills, seeProjects],
   },
   {
     id: "devops",
-    keywords: ["docker", "devops", "deploy", "deployment", "ci", "cd", "ci cd", "pipeline", "github actions", "container", "nginx", "infrastructure", "hosting", "render"],
+    keywords: ["docker", "devops", "deploy", "deployment", "ci", "cd", "ci cd", "pipeline", "github actions", "container", "nginx", "infrastructure", "hosting", "render", "aws", "ecs", "fargate", "cloudflare", "lambda"],
     answer:
-      "Both personal projects ship as Docker images with compose files and render.yaml deploy configs, and ChorKaun uses a production Nginx config so the frontend, REST API and WebSocket upgrade all sit behind one URL. Pulse QA runs its automation through GitHub Actions.\n\nSo the deployment story isn't 'push to a host and hope' — it's containerised, reproducible, and configured so local and production behave the same way.",
+      "Professional work deploys Dockerised services on AWS — ECS, Fargate, EC2, Lambda — with CI/CD, Secrets Manager, and Cloudflare WAF/DDoS protection. Pulse QA runs on ECS with Fargate; the load-testing platform on EC2; healthcare APIs behind a load balancer with auto-scaling.\n\nPersonal projects ship as Docker images too: ChorKaun is live on Render; Question Game on Vercel and Railway/Render; this portfolio on GitHub Pages.",
     actions: [
       seeSkills,
-      { type: "link", href: `${GITHUB}/ChorKaun`, label: "See the Dockerfile" },
+      { type: "link", href: `${GITHUB}/ChorKaun`, label: "See ChorKaun on GitHub" },
     ],
   },
   {
     id: "testing",
-    keywords: ["testing", "test", "tests", "qa", "quality", "automation", "selenium", "cucumber", "gherkin", "bdd", "playwright", "browserstack", "unit test"],
+    keywords: ["testing", "test", "tests", "qa", "quality", "automation", "selenium", "katalon", "locust", "playwright", "unit test"],
     answer:
-      "Testing is a professional specialism, not a side interest. Pulse QA is a full test automation platform he worked on: record-and-playback authoring so tests don't need hand-written scripts, cross-device and cross-platform execution, AI-assisted stability so tests adapt to UI changes rather than turning flaky, live run monitoring with failures surfaced as they happen, and parallel execution to keep suites fast. Under the hood it uses Gherkin/Cucumber for BDD specs and BrowserStack for the device grid.\n\nHe also wrote unit test suites covering booking and availability logic on the Room Rental platform — specifically to make double-bookings impossible.",
+      "Testing is a professional specialism. Pulse QA is a full test-automation platform: drag-and-drop test-case building, Java execution engines for web and mobile, a chat-based AI assistant for run analysis, parallel regression/smoke/sanity suites, and CI/CD integration.\n\nThe load-testing platform auto-generates Locust scripts, runs them asynchronously with retry and stop controls, visualises per-endpoint metrics, and adds Selenium- and Katalon-driven UI testing. Skills also include JMeter, k6, and Postman.",
     actions: [
-      { type: "link", href: `${GITHUB}/PulseQA`, label: "Pulse QA on GitHub" },
+      { type: "ask", query: "Tell me about Pulse QA", label: "Pulse QA" },
       seeProjects,
     ],
   },
   {
     id: "performance",
-    keywords: ["performance", "load test", "load testing", "jmeter", "k6", "locust", "stress test", "scale", "scalability", "bottleneck", "optimisation", "optimization", "power bi"],
+    keywords: ["performance", "load test", "load testing", "jmeter", "k6", "locust", "stress test", "scale", "scalability", "bottleneck", "optimisation", "optimization"],
     answer:
-      "He ran performance testing against Power BI reporting using JMeter, k6 and Locust together — simulating concurrent users hitting reports and confirming the system held under real demand. Custom load profiles reproduced spike, soak and stress patterns rather than just a flat ramp, and API monitoring tracked response times for DAX queries and filter applications specifically.\n\nThat instrumentation is what made the findings actionable: the bottlenecks turned out to be slow-loading visuals and expensive DAX queries, so the optimisation work was targeted instead of guesswork.",
+      "The Load Testing Platform is a full-stack system to configure, run, and monitor load and UI tests from the browser. Locust scripts are generated per project and run asynchronously with retry and stop controls. Per-endpoint metrics — request and failure counts, min/median/average/max response time, requests/sec — land in MongoDB and show up on an ApexCharts dashboard. JWT covers user, project, and invite management; hosting is AWS EC2 with Secrets Manager.\n\nJMeter and k6 sit alongside Locust in his testing toolkit.",
     actions: [
-      { type: "link", href: `${GITHUB}/LoadTesting`, label: "Load Testing repo" },
+      { type: "ask", query: "Tell me about Load Testing Platform", label: "Load Testing Platform" },
       seeProjects,
     ],
   },
   {
     id: "ai",
-    keywords: ["ai", "ml", "machine learning", "artificial intelligence", "nlp", "data science", "analytics", "llm", "model"],
+    keywords: ["ai", "ml", "machine learning", "artificial intelligence", "nlp", "data science", "analytics", "llm", "model", "chat assistant"],
     answer:
-      "His AI work is applied rather than research-flavoured. Decision Pulse AI let users query data in natural language through a chat interface and get charts back, with ML models running underneath to detect trends, anomalies and outliers automatically. It also recommended KPIs based on dataset structure and business context, and embedded into other applications via iFrame or SDK.\n\nPulse QA uses AI differently — for test stability, adapting selectors and flows when the UI changes so suites don't break on every release.",
+      "His AI work is applied rather than research-flavoured. Decision Pulse AI lets users query data in natural language through a chat interface and get charts back, with ML models detecting trends, anomalies, and outliers. Pulse QA's chat assistant analyses test runs and suggests corrective actions. Question Game uses an AI-assisted generator to scale the question bank. This portfolio's assistant is a local knowledge base — no external API calls.",
     actions: [
       { type: "ask", query: "Tell me about Decision Pulse AI", label: "Decision Pulse AI" },
+      seeProjects,
+    ],
+  },
+  {
+    id: "powerbi",
+    keywords: ["power bi", "powerbi", "d3", "d3.js", "visual", "visuals", "heatmap", "sankey", "cohort", "tableau"],
+    answer:
+      "At Argus he built interactive Power BI custom visuals with TypeScript, D3.js, and the Power BI Visuals API for retail, pricing, and supply chain analytics: a price elasticity heatmap, a promo projection chart, cohort analysis with configurable groupings, and Sankey plus supply-chain flow charts with filtering and tooltips.",
+    actions: [
+      { type: "ask", query: "Tell me about Custom Power BI Visuals", label: "Power BI visuals" },
       seeProjects,
     ],
   },
@@ -165,20 +182,76 @@ export const TOPICS = [
   // ----------------------------------------------------------------- projects
   {
     id: "projects",
-    keywords: ["project", "projects", "portfolio work", "what has he built", "what have you built", "work", "built", "case study", "experience", "apps", "products"],
+    keywords: ["project", "projects", "portfolio work", "what has he built", "what have you built", "work", "built", "case study", "apps", "products"],
     answer:
-      "Seven projects, split into professional work and personal builds.\n\nProfessional: Pulse QA (test automation platform), Load Testing (JMeter/k6/Locust performance work on Power BI), Decision Pulse AI (natural-language analytics with ML-driven insights), a Doctor Management System (appointment booking with Twilio and Microsoft Teams integration) and a Room Rental marketplace (Firestore APIs, React front end, tested booking flows).\n\nPersonal: ChorKaun, a real-time four-player game with voice chat, and Fake Answer Party, an online bluffing party game — both Socket.IO multiplayer, both containerised.\n\nAsk me about any one of them and I'll go deeper, or jump to the section for the full write-ups.",
+      "Twelve selected projects, grouped by where they were built.\n\nArgus Systems: Pulse QA (test automation), Load Testing Platform, Decision Pulse AI, and custom Power BI visuals.\n\nBI Hub Solution: a healthcare patient-provider app, and SchedAssist SaaS for clinic management.\n\nRamy Infotech: an e-commerce website.\n\nPersonal and other: this portfolio, a Doctor Management System, Question Game (Fake Answer Party), ChorKaun, and a currency converter.\n\nAsk me about any one of them and I'll go deeper.",
     actions: [
       seeProjects,
-      { type: "ask", query: "Tell me about ChorKaun", label: "ChorKaun" },
       { type: "ask", query: "Tell me about Pulse QA", label: "Pulse QA" },
+      { type: "ask", query: "Tell me about ChorKaun", label: "ChorKaun" },
     ],
   },
   {
-    id: "chorkaun",
-    keywords: ["chorkaun", "chor kaun", "chor", "raja mantri", "sipahi", "voice game", "voice chat"],
+    id: "pulseqa",
+    keywords: ["pulse qa", "pulseqa", "test platform", "test automation platform", "dnd-kit", "codemirror"],
     answer:
-      "ChorKaun is a real-time four-player web game built on Raja · Mantri · Chor · Sipahi. One player hosts, shares a six-digit room code, and the game runs live — secret role assignment, a host-controlled round flow, guess resolution, a running leaderboard across rounds, and push-to-talk voice so players can actually accuse each other.\n\nStack: TypeScript and React with Vite on the front, Express and Socket.IO on the back, better-sqlite3 for state. The whole thing builds into a single Docker image with an Nginx production config, so frontend, REST API and WebSocket upgrades all serve from one URL — which removes the CORS and sticky-session headaches you normally hit deploying a socket app.\n\nIt's the best single example of his range: typed frontend, real-time backend, embedded database, containerised deploy.",
+      "Pulse QA is a test automation platform. He built the React front end for drag-and-drop test-case building and script editing (Material UI, dnd-kit, CodeMirror), paired with Java-based backend, web, and mobile execution engines. FastAPI and MongoDB sit in the stack; the platform is Dockerised and deployed on AWS ECS with Fargate.\n\nA chat-based AI assistant helps analyse test runs and surface corrective actions. It supports regression, smoke, and sanity suites across web and mobile, with parallel execution and CI/CD integration to reduce cycle time.",
+    actions: [seeProjects],
+  },
+  {
+    id: "loadtesting",
+    keywords: ["load testing project", "load testing platform", "loadtesting", "performance project", "katalon"],
+    answer:
+      "The Load Testing Platform is a full-stack system (FastAPI, MongoDB, React/Vite, ApexCharts) to configure, run, and monitor load and UI tests from the browser. Locust scripts are auto-generated per project and run asynchronously with retry and stop controls. Metrics are parsed per endpoint and visualised on a reporting dashboard. Selenium and Katalon cover UI regression, smoke, and sanity checks. JWT handles users, projects, and invites; the app is hosted on AWS EC2 with credentials in Secrets Manager.",
+    actions: [seeProjects],
+  },
+  {
+    id: "decisionpulse",
+    keywords: ["decision pulse", "decision pulse ai", "decisionpulse", "dashboard", "kpi", "self service", "embedded analytics", "bi"],
+    answer:
+      "Decision Pulse AI is an analytics platform with a chat interface that generates charts and insights from natural language. Drag-and-drop dashboards sit on ML models that detect anomalies, trends, and outliers. It suggests KPIs from dataset schema and business domain, and embeds into other web apps through an iFrame or SDK. The AWS-hosted product and its embeds are protected with Cloudflare WAF and DDoS protection.\n\nIt's client work, so the repository is private — Avinash can walk through the architecture directly.",
+    actions: [seeContact, seeProjects],
+  },
+  {
+    id: "powerbiproject",
+    keywords: ["custom power bi", "power bi visuals", "price elasticity", "promo projection", "sankey chart", "supply chain"],
+    answer:
+      "Custom Power BI visuals for retail, pricing, and supply chain analytics, built with TypeScript, D3.js, and the Power BI Visuals API.\n\n• Price Elasticity Heatmap — how price changes affect demand.\n• Promo Projection Chart — projected sales, engagement, and brand-awareness from promotions.\n• Cohort Analysis — retention and engagement with configurable groupings and color scales.\n• Sankey Chart and Supply Chain — flow across process stages, with interactive filtering and tooltips.",
+    actions: [seeProjects],
+  },
+  {
+    id: "healthcare",
+    keywords: ["healthcare app", "patient-provider", "patient provider", "consultation", "ses", "sns", "cloudfront"],
+    answer:
+      "The healthcare app is a patient-provider communication platform for secure messaging, appointment scheduling, and operational coordination across web and mobile. REST APIs in Node.js and Python run on PostgreSQL, containerised and deployed on AWS ECS with Fargate and EC2 behind a load balancer and horizontal auto-scaling.\n\nStripe consultation payments use PaymentIntents with webhook confirmation. Background scheduling and notifications go through AWS Lambda, SNS, and SES with retries and structured logging. Sensitive data is protected with Secrets Manager, CloudFront signed URLs for private S3 files, Cloudflare WAF, and role-based authentication. CI/CD includes security gates and code-quality checks.",
+    actions: [seeProjects],
+  },
+  {
+    id: "schedassist",
+    keywords: ["schedassist", "sched assist", "clinic management", "clinic", "whatsapp", "sms", "multi-tenant", "multi tenant"],
+    answer:
+      "SchedAssist is an end-to-end clinic management SaaS portal: live appointment scheduling, automated WhatsApp/SMS reminders, dynamic per-clinic theming, and chatbot workflows that lifted administrative productivity by 40%.\n\nReal-time booking includes slot availability and double-booking prevention. Reminders use scheduled background jobs with delivery-status webhooks and retry handling. Stripe subscription billing covers plan activation, failed payments, and cancellations. Chatbot workflows handle booking, rescheduling, and FAQs on Node.js REST APIs with Redis caching, deployed on AWS with CI/CD.",
+    actions: [seeProjects],
+  },
+  {
+    id: "ecommerce",
+    keywords: ["e-commerce", "ecommerce", "e commerce", "online store", "shop", "csrf"],
+    answer:
+      "At Ramy Infotech he built a responsive e-commerce website: landing, contact, thank-you, and career pages, plus shop and admin flows with user login sessions. Product image upload includes file-type checks; forms are protected against CSRF. JWT-protected CRUD APIs were implemented with Node.js, Express, MongoDB, and EJS, and tested in Postman.",
+    actions: [seeProjects],
+  },
+  {
+    id: "portfolio-project",
+    keywords: ["personal portfolio website", "this portfolio", "grappltech"],
+    answer:
+      "This portfolio is itself a listed project: React, Vite, Tailwind CSS, Framer Motion, React Hook Form, Axios, and the Web Speech API, deployed to GitHub Pages. It has animated sections, smooth-scroll navigation, active-section tracking, a resume download, a validated contact form with a backup endpoint, and the in-browser assistant you're talking to — no external model calls.",
+    actions: [{ type: "link", href: `${GITHUB}/portfolio`, label: "Source on GitHub" }],
+  },
+  {
+    id: "chorkaun",
+    keywords: ["chorkaun", "chor kaun", "chor", "raja mantri", "sipahi", "voice game", "voice chat", "matchmaking"],
+    answer:
+      "ChorKaun is a real-time multiplayer card game. Players create or join rooms with six-digit codes, can rejoin after disconnect, and can use public matchmaking. There's a persistent leaderboard and in-game push-to-talk voice.\n\nStack: React (Vite), Express, Socket.IO, SQLite, Docker, deployed live on Render. It's a clean example of server-authoritative real-time design, room-based WebSockets, and a containerised deploy.",
     actions: [
       { type: "link", href: `${GITHUB}/ChorKaun`, label: "View on GitHub" },
       seeProjects,
@@ -188,58 +261,31 @@ export const TOPICS = [
     id: "fakeanswer",
     keywords: ["fake answer", "fake answer party", "questiongame", "question game", "bluffing", "bluff", "fibbage", "party game", "trivia"],
     answer:
-      "Fake Answer Party is an online bluffing party game in the spirit of Fibbage. Players are shown a question, submit convincing fake answers, then vote — you score for guessing the real answer and for fooling other players with yours. It ships several modes including Fake News, Logo Challenge and World Trivia.\n\nStack: React and Vite with Material UI on the front, Express and Socket.IO handling rooms and live voting, and PostgreSQL via Supabase storing the question bank and player history across games. Like ChorKaun it's Docker-composed with a render.yaml for deploys.\n\nThe scoring-and-voting loop is the tricky bit — everyone has to submit before anyone sees options, and the server has to prevent players voting for their own fake answer.",
+      "Question Game (Fake Answer Party) is a real-time multiplayer bluffing game. The server-authoritative flow is create room, join, submit, vote, results, across multiple game modes. An AI-assisted question generator scales the question bank.\n\nStack: React (Vite), Node.js, Express, Socket.IO, PostgreSQL/Supabase, deployed on Vercel and Railway/Render. The scoring-and-voting loop is the tricky bit — everyone has to submit before anyone sees options, and the server has to prevent players voting for their own fake answer.",
     actions: [
       { type: "link", href: `${GITHUB}/QuestionGame`, label: "View on GitHub" },
       seeProjects,
     ],
   },
   {
-    id: "pulseqa",
-    keywords: ["pulse qa", "pulseqa", "test platform", "test automation platform", "record and playback"],
-    answer:
-      "Pulse QA is a test automation platform aimed at making test creation possible without hand-writing scripts. Record-and-playback captures flows directly, cases run across multiple devices and platforms for coverage breadth, and AI-driven stability adapts tests to UI changes so they don't turn flaky after every front-end tweak.\n\nExecution is monitored live — failures surface the moment they occur with suggested corrective actions rather than at the end of a run — and parallel execution keeps whole suites fast. The repo uses Gherkin feature files with Cucumber for BDD specs, BrowserStack for the device grid, and GitHub Actions to drive it all.",
-    actions: [
-      { type: "link", href: `${GITHUB}/PulseQA`, label: "View on GitHub" },
-      seeProjects,
-    ],
-  },
-  {
-    id: "loadtesting",
-    keywords: ["load testing project", "loadtesting", "performance project", "power bi testing"],
-    answer:
-      "The Load Testing work targeted Power BI reporting. He used JMeter, k6 and Locust to simulate concurrent users opening reports, with custom load profiles that reproduced spike, soak and stress patterns rather than a single flat ramp — each one exposes different failure modes.\n\nAlongside that he instrumented Power BI API monitoring to track response times for DAX queries and filter applications specifically. That's what turned vague 'reports feel slow' complaints into concrete findings: slow-loading visuals and expensive DAX queries, both fixable once identified.",
-    actions: [
-      { type: "link", href: `${GITHUB}/LoadTesting`, label: "View on GitHub" },
-      seeProjects,
-    ],
-  },
-  {
-    id: "decisionpulse",
-    keywords: ["decision pulse", "decision pulse ai", "decisionpulse", "dashboard", "kpi", "self service", "embedded analytics", "bi"],
-    answer:
-      "Decision Pulse AI was an analytics platform built to get non-technical users past the query builder. It supported natural-language querying through a chat interface — ask a question, get a chart — plus drag-and-drop self-service dashboarding that removed the need for developer involvement entirely.\n\nUnderneath, ML models detected trends, anomalies and outliers automatically, and the system recommended KPIs based on dataset structure and business context rather than making users guess what to measure. It could also be embedded into other web applications through an iFrame or an SDK.\n\nIt's client work, so the repository is private — but Avinash can walk through the architecture directly.",
-    actions: [seeContact, seeProjects],
-  },
-  {
     id: "doctor",
-    keywords: ["doctor", "doctor management", "appointment", "hospital", "clinic", "twilio", "teams", "healthcare", "booking system"],
+    keywords: ["doctor", "doctor management", "appointment", "hospital", "twilio", "teams", "booking system"],
     answer:
-      "The Doctor Management System is an appointment platform built on a centralised Express and Node.js server, written in modern ES6 and documented in Postman so the API stayed usable across the team. React handles the patient-facing booking portal, where anyone can book an appointment online.\n\nThe integration work is the notable part: Twilio and Microsoft Teams are wired into the Node backend for appointment notifications and clinician communication — so the system reaches people where they already are instead of relying on them checking a dashboard.",
+      "The Doctor Management System is a personal healthcare project: a centralised Express (ES6) backend with a React front end, documented and tested in Postman. Twilio and Microsoft Teams are integrated for appointment communication and notifications.",
     actions: [seeContact, seeProjects],
   },
   {
-    id: "rental",
-    keywords: ["room rental", "rental", "rent", "marketplace", "listing", "property", "firestore project"],
+    id: "currency",
+    keywords: ["currency", "currency converter", "exchange rate", "forex", "finance utility"],
     answer:
-      "The Room Rental Website is a marketplace where he built the APIs and the unit test suite, handling Firestore API development in Node.js with a React front end on top.\n\nOwners list rooms with photographs, pricing and availability windows; renters filter by location and budget and send booking requests without leaving the site. Firestore security rules and role-based access keep listing and enquiry data scoped to the right accounts, and the unit tests cover the booking and availability paths specifically so double-bookings can't slip through — which is the failure mode that actually costs a rental platform its users.",
-    actions: [seeContact, seeProjects],
+      "A personal finance utility: a responsive multi-currency converter in React with a public exchange-rate API, CSS/Flexbox layout, real-time rates, and input validation.",
+    actions: [seeProjects],
   },
   {
     id: "personal-vs-pro",
     keywords: ["personal project", "personal projects", "side project", "own time", "hobby", "professional work", "client work", "company work"],
     answer:
-      "The work is split deliberately. Professional projects — Pulse QA, Load Testing, Decision Pulse AI, the Doctor Management System and Room Rental — were built in a commercial setting, so most of those repositories are private.\n\nPersonal projects are ChorKaun and Fake Answer Party, both built end to end on his own time and both fully public on GitHub. If you want to read actual code rather than descriptions, those two are where to look.",
+      "Professional work at Argus and BI Hub — Pulse QA, Load Testing, Decision Pulse AI, Power BI visuals, the healthcare app, and SchedAssist — was built in a commercial setting, so most of those repositories are private.\n\nPersonal projects include ChorKaun, Question Game, the Doctor Management System, the currency converter, and this portfolio. ChorKaun and Question Game are the best public code samples on GitHub.",
     actions: [
       seeProjects,
       { type: "link", href: GITHUB, label: "Browse GitHub" },
@@ -261,7 +307,7 @@ export const TOPICS = [
     id: "hire",
     keywords: ["hire", "hiring", "available", "availability", "freelance", "contract", "job", "opportunity", "role", "work together", "recruit", "open to work", "notice period"],
     answer:
-      "Yes — he's open to full-time roles, contract work and selective side builds. He's a good fit if you need someone who can take a feature from schema through API to interface without handoffs, or specifically if you need real-time functionality, test automation or performance work.\n\nFor specifics like notice period, rates or start dates, send him a message and he'll answer directly.",
+      "Yes — he's open to full-time roles, contract work and selective side builds. He's a good fit if you need someone who can take a feature from schema through API to interface without handoffs — especially React/TypeScript, FastAPI/Node, AWS, test automation, Power BI visuals, or real-time functionality.\n\nFor specifics like notice period, rates or start dates, send him a message and he'll answer directly.",
     actions: [seeContact, { type: "ask", query: "What's his tech stack?", label: "Check the stack first" }],
   },
   {
@@ -275,14 +321,14 @@ export const TOPICS = [
     id: "resume",
     keywords: ["resume", "cv", "download", "pdf", "curriculum"],
     answer:
-      "The Download Resume button at the top of the page will pull down the full PDF — it covers his experience and stack in more conventional detail than I do.",
+      "The Download Resume button at the top of the page will pull down the full PDF — experience at Argus, BI Hub, and Ramy Infotech, the twelve selected projects, and the full skills list.",
     actions: [{ type: "scroll", to: "home", label: "Go to the download button" }],
   },
   {
     id: "social",
     keywords: ["github", "git hub", "linkedin", "social", "repo", "repository", "code", "source", "open source", "profile link"],
     answer:
-      "GitHub is where the public code lives — ChorKaun and Fake Answer Party are the two worth reading, alongside the Pulse QA and Load Testing repositories. LinkedIn covers the professional history in the usual format.",
+      "GitHub is where the public code lives — ChorKaun, Question Game, and this portfolio are the ones worth reading. LinkedIn covers the professional history in the usual format.",
     actions: [
       { type: "link", href: GITHUB, label: "GitHub" },
       { type: "link", href: LINKEDIN, label: "LinkedIn" },
@@ -290,16 +336,16 @@ export const TOPICS = [
   },
   {
     id: "this-site",
-    keywords: ["this site", "this website", "this portfolio", "built this", "how was this made", "what is this built with", "your website", "this page"],
+    keywords: ["this site", "this website", "this page", "built this", "how was this made", "what is this built with", "your website"],
     answer:
-      "This page is React with Vite, styled with Tailwind, animated with Framer Motion, and using react-scroll for the section navigation. The assistant you're talking to runs entirely in your browser — no API calls, no data leaving the page — and can read its answers aloud using the browser's built-in speech synthesis.",
+      "This page is React with Vite, styled with Tailwind, animated with Framer Motion, and using react-scroll for the section navigation. The assistant you're talking to runs entirely in your browser — no API calls, no data leaving the page — and can read its answers aloud using the browser's built-in speech synthesis. It's also listed as a project on the resume.",
     actions: [seeSkills, { type: "link", href: `${GITHUB}/portfolio`, label: "Source on GitHub" }],
   },
   {
     id: "assistant",
     keywords: ["who are you", "what are you", "are you a bot", "are you ai", "chatgpt", "are you human", "what can you do", "help"],
     answer:
-      "I'm a scripted assistant built into this portfolio — no model behind me, just a hand-written knowledge base about Avinash's work, which is why my answers stay accurate and instant.\n\nI can go deep on any of the seven projects, break down the stack by layer, explain how he approaches building and testing, or point you at the right way to get in touch. Try asking about a specific project or technology.",
+      "I'm a scripted assistant built into this portfolio — no model behind me, just a hand-written knowledge base about Avinash's work, which is why my answers stay accurate and instant.\n\nI can go deep on any of the twelve projects, break down the stack by layer, explain how he approaches building and testing, or point you at the right way to get in touch. Try asking about a specific project or technology.",
     actions: [
       { type: "ask", query: "What has he built?", label: "His projects" },
       { type: "ask", query: "What's his tech stack?", label: "His stack" },
@@ -310,7 +356,7 @@ export const TOPICS = [
 export const FALLBACK = {
   id: "fallback",
   answer:
-    "I don't have a good answer for that one. I'm most useful on his projects (ChorKaun, Fake Answer Party, Pulse QA, Load Testing, Decision Pulse AI, the Doctor Management System or Room Rental), the stack behind them — React, TypeScript, Node, Socket.IO, databases, Docker, testing — how he works, or how to reach him.\n\nFor anything outside that, the contact form is the right place to ask him directly.",
+    "I don't have a good answer for that one. I'm most useful on his projects (Pulse QA, Load Testing, Decision Pulse AI, Power BI visuals, Healthcare App, SchedAssist, e-commerce, this portfolio, Doctor Management, Question Game, ChorKaun, Currency Converter), the stack behind them — React, TypeScript, FastAPI, Node, AWS, Socket.IO, testing — how he works, or how to reach him.\n\nFor anything outside that, the contact form is the right place to ask him directly.",
   actions: [
     { type: "ask", query: "What has he built?", label: "His projects" },
     { type: "ask", query: "What's his tech stack?", label: "His stack" },

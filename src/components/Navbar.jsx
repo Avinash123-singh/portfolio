@@ -30,7 +30,7 @@ function Navbar() {
               <h1 className="font-display font-bold text-lg text-cream leading-tight">
                 Avinash Singh
               </h1>
-              <p className="text-xs text-sand tracking-wide">Software Engineer</p>
+              <p className="text-xs text-sand tracking-wide">Software Development Engineer</p>
             </div>
           </Link>
 

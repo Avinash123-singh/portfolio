@@ -54,7 +54,7 @@ function Home() {
               <SectionTag index="01" label="Introduction" color={getSectionColor("home")} />
             </motion.div>
             <motion.span variants={item} className="section-label">
-              Software Engineer
+              Software Development Engineer
             </motion.span>
             <motion.h1
               variants={item}
@@ -75,8 +75,8 @@ function Home() {
                     <ReactTyped
                       strings={[
                         "real-time systems",
-                        "production APIs",
-                        "polished UIs",
+                        "AI analytics",
+                        "Power BI visuals",
                       ]}
                       typeSpeed={45}
                       backSpeed={35}
@@ -92,13 +92,13 @@ function Home() {
               variants={item}
               className="mt-6 text-cream/70 leading-relaxed max-w-xl"
             >
-              I work across the whole stack — React and TypeScript on the
-              front, Node, Express and WebSockets behind it, and MongoDB,
-              PostgreSQL or SQLite underneath. My work spans real-time
-              multiplayer platforms, AI-assisted analytics tooling, and QA and
-              performance automation built to hold up under load. I care as
-              much about what happens when traffic spikes as I do about how the
-              interface feels on a good day.
+              Full-stack engineer with 5+ years shipping web platforms across
+              healthcare, SaaS, test automation, and AI-powered analytics.
+              React and TypeScript on the front; Node.js, Python, Express, and
+              FastAPI on the back; PostgreSQL, MongoDB, and Redis for data.
+              Recent work includes custom Power BI visuals, Stripe and
+              WhatsApp integrations, and real-time multiplayer apps — deployed
+              with Docker and CI/CD on AWS.
             </motion.p>
 
             <motion.div variants={item} className="flex flex-col sm:flex-row gap-10 mt-10">

@@ -1,9 +1,10 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaCss3Alt } from "react-icons/fa";
+import { FaAws } from "react-icons/fa";
 import {
   SiJavascript,
   SiTypescript,
+  SiPython,
   SiHtml5,
   SiReact,
   SiTailwindcss,
@@ -11,18 +12,17 @@ import {
   SiMui,
   SiNodedotjs,
   SiExpress,
+  SiFastapi,
   SiSocketdotio,
-  SiJsonwebtokens,
   SiMongodb,
   SiPostgresql,
   SiSqlite,
-  SiFirebase,
+  SiRedis,
   SiGit,
   SiDocker,
-  SiGithubactions,
   SiPostman,
   SiSelenium,
-  SiCucumber,
+  SiLocust,
   SiApachejmeter,
   SiK6,
 } from "react-icons/si";
@@ -42,8 +42,8 @@ const GROUPS = [
     items: [
       { name: "JavaScript", Icon: SiJavascript, color: "#F7DF1E" },
       { name: "TypeScript", Icon: SiTypescript, color: "#3178C6" },
+      { name: "Python", Icon: SiPython, color: "#3776AB" },
       { name: "HTML5", Icon: SiHtml5, color: "#E34F26" },
-      { name: "CSS3", Icon: FaCss3Alt, color: "#1572B6" },
     ],
   },
   {
@@ -64,8 +64,8 @@ const GROUPS = [
     items: [
       { name: "Node.js", Icon: SiNodedotjs, color: "#83CD29" },
       { name: "Express", Icon: SiExpress, color: "#DDDDDD" },
+      { name: "FastAPI", Icon: SiFastapi, color: "#009688" },
       { name: "Socket.IO", Icon: SiSocketdotio, color: "#8AD7FF" },
-      { name: "REST / JWT", Icon: SiJsonwebtokens, color: "#D264FF" },
     ],
   },
   {
@@ -76,27 +76,27 @@ const GROUPS = [
       { name: "MongoDB", Icon: SiMongodb, color: "#47A248" },
       { name: "PostgreSQL", Icon: SiPostgresql, color: "#5A86F0" },
       { name: "SQLite", Icon: SiSqlite, color: "#3FA9E8" },
-      { name: "Firebase", Icon: SiFirebase, color: "#FFCA28" },
+      { name: "Redis", Icon: SiRedis, color: "#DC382D" },
     ],
   },
   {
     title: "DevOps & Tools",
-    blurb: "Shipping, containers and pipelines",
+    blurb: "Shipping, containers and cloud",
     accent: "#2496ED",
     items: [
       { name: "Git", Icon: SiGit, color: "#F05032" },
       { name: "Docker", Icon: SiDocker, color: "#4BA6F5" },
-      { name: "GitHub Actions", Icon: SiGithubactions, color: "#5CA8FF" },
+      { name: "AWS", Icon: FaAws, color: "#FF9900" },
       { name: "Postman", Icon: SiPostman, color: "#FF6C37" },
     ],
   },
   {
     title: "Testing & QA",
-    blurb: "Automation, BDD and load profiling",
+    blurb: "Automation, load and performance",
     accent: "#E2557D",
     items: [
       { name: "Selenium", Icon: SiSelenium, color: "#5BC93F" },
-      { name: "Cucumber", Icon: SiCucumber, color: "#3FD86B" },
+      { name: "Locust", Icon: SiLocust, color: "#3FD86B" },
       { name: "JMeter", Icon: SiApachejmeter, color: "#EC5B63" },
       { name: "k6", Icon: SiK6, color: "#9A85FF" },
     ],

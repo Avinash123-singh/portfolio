@@ -28,20 +28,23 @@ function About() {
                 The Short Version
               </h3>
               <p className="text-cream/75 leading-relaxed">
-                My work sits on both sides of the API boundary. On the server
-                that means Node and Express services, WebSocket layers for
-                anything real-time, and data modelled in MongoDB, PostgreSQL or
-                SQLite depending on what the problem actually needs. On the
-                client it means React and TypeScript, built to stay readable
-                once a feature has been through three rounds of changes.
+                I work the full feature lifecycle — UI, API, and database
+                design through cloud deployment and production troubleshooting.
+                Strong in React and TypeScript on the front end; Node.js,
+                Python, Express, and FastAPI on the back; PostgreSQL, MongoDB,
+                and Redis for data. Services go out containerised with Docker
+                and CI/CD on AWS (ECS, Fargate, EC2, Lambda), secured with
+                Secrets Manager and Cloudflare.
               </p>
               <p className="text-cream/75 leading-relaxed mt-4">
-                Recent work has run from real-time multiplayer game backends
-                and AI-assisted analytics tooling to QA automation and
-                load-testing platforms — the kind of systems where a bug shows
-                up as a stack trace at 2am rather than a misaligned button.
-                That has made me fairly opinionated about logging, error paths
-                and testing the unhappy cases.
+                That has covered healthcare and clinic SaaS, test-automation
+                and load-testing platforms, AI chat for test analysis,
+                natural-language-to-chart analytics, ML-based anomaly
+                detection, Stripe payments, WhatsApp/SMS integrations, and
+                custom Power BI visuals with D3.js — plus real-time multiplayer
+                apps shipped independently. The common thread is systems where
+                a bug shows up as a stack trace at 2am rather than a
+                misaligned button.
               </p>
             </div>
           </Reveal>
@@ -53,11 +56,11 @@ function About() {
               </h3>
               <ul className="space-y-3 text-cream/75 text-sm">
                 <li>▸ End-to-end ownership, from schema to UI</li>
-                <li>▸ Real-time architecture with Socket.IO</li>
-                <li>▸ API design, documentation &amp; versioning</li>
-                <li>▸ Automated testing and load profiling</li>
-                <li>▸ Containerised deploys with Docker &amp; CI</li>
-                <li>▸ Plain-language updates, no surprises</li>
+                <li>▸ REST APIs, FastAPI, and JWT access</li>
+                <li>▸ Real-time apps with Socket.IO</li>
+                <li>▸ Power BI custom visuals &amp; D3.js</li>
+                <li>▸ Docker, CI/CD, and AWS deploys</li>
+                <li>▸ Applied AI, testing, and load profiling</li>
               </ul>
             </div>
           </Reveal>

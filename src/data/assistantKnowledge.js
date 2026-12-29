@@ -54,7 +54,7 @@ export const TOPICS = [
     id: "about",
     keywords: ["who is avinash", "who are you talking about", "about avinash", "about him", "tell me about him", "his background", "background", "introduce", "introduction", "bio", "profile"],
     answer:
-      "Avinash Singh is a Software Development Engineer with 5+ years building and shipping web platforms across healthcare, SaaS, test automation, and AI-powered analytics. He works the full feature lifecycle — UI, API, and database design through cloud deployment and production troubleshooting.\n\nStrong in React and TypeScript on the front; Node.js, Python, Express, and FastAPI on the back; PostgreSQL, MongoDB, and Redis for data. He deploys containerised services with Docker and CI/CD on AWS (ECS, Fargate, EC2, Lambda), secured with Secrets Manager and Cloudflare. Applied-AI work includes a chat assistant for test analysis, natural-language-to-chart analytics, and ML-based anomaly detection — plus Stripe, WhatsApp/SMS, custom Power BI visuals with D3.js, and real-time multiplayer apps.",
+      "Avinash Singh is a Full Stack Engineer with 5+ years building and shipping web platforms across healthcare, SaaS, test automation, and AI-powered analytics. He works the full feature lifecycle — UI, API, and database design through cloud deployment and production troubleshooting.\n\nStrong in React and TypeScript on the front; Node.js, Python, Express, and FastAPI on the back; PostgreSQL, MongoDB, and Redis for data. He deploys containerised services with Docker and CI/CD on AWS (ECS, Fargate, EC2, Lambda), secured with Secrets Manager and Cloudflare. Applied-AI work includes a chat assistant for test analysis, natural-language-to-chart analytics, and ML-based anomaly detection — plus Stripe, WhatsApp/SMS, custom Power BI visuals with D3.js, and real-time multiplayer apps.",
     actions: [
       { type: "scroll", to: "about", label: "Read the full background" },
       seeProjects,
@@ -64,7 +64,7 @@ export const TOPICS = [
     id: "experience",
     keywords: ["experience", "work history", "career", "argus", "bi hub", "ramy", "employer", "company", "job history", "years"],
     answer:
-      "About 5+ years across three roles:\n\n• Full Stack Engineer at Argus Systems (Sep 2023 – Nov 2026) — test-automation, load-testing, and AI analytics platforms; FastAPI and MongoDB; Power BI custom visuals; AWS ECS/Fargate/EC2 with Cloudflare.\n• Software Development Engineer at BI Hub Solution, remote (Dec 2021 – Aug 2023) — healthcare and clinic products with Node.js, Python, React, PostgreSQL; Stripe, WhatsApp/SMS; AWS ECS, Fargate, EC2, Lambda.\n• Software Engineer at Ramy Infotech, Noida (Apr 2021 – Nov 2021) — responsive UIs, front-end performance, and APIs for an e-commerce site.",
+      "About 5+ years across three roles:\n\n• Full Stack Engineer at Argus Systems (Aug 2024 – Nov 2026) — healthcare and clinic products with Node.js, Python, React, PostgreSQL; Stripe, WhatsApp/SMS; AWS ECS, Fargate, EC2, Lambda.\n• Software Development Engineer at BI Hub Solution, remote (Dec 2021 – Jul 2024) — test-automation, load-testing, and AI analytics platforms; Python (FastAPI) and Java; Power BI custom visuals; AWS ECS/Fargate/EC2 with Cloudflare.\n• Software Engineer at Ramy Infotech, Noida (Apr 2021 – Nov 2021) — responsive UIs, front-end performance, and APIs for an e-commerce site.",
     actions: [seeProjects, { type: "scroll", to: "about", label: "Read the background" }],
   },
   {
@@ -172,7 +172,7 @@ export const TOPICS = [
     id: "powerbi",
     keywords: ["power bi", "powerbi", "d3", "d3.js", "visual", "visuals", "heatmap", "sankey", "cohort", "tableau"],
     answer:
-      "At Argus he built interactive Power BI custom visuals with TypeScript, D3.js, and the Power BI Visuals API for retail, pricing, and supply chain analytics: a price elasticity heatmap, a promo projection chart, cohort analysis with configurable groupings, and Sankey plus supply-chain flow charts with filtering and tooltips.",
+      "At BI Hub he built interactive Power BI custom visuals with TypeScript, D3.js, and the Power BI Visuals API for retail, pricing, and supply chain analytics: a price elasticity heatmap, a promo projection chart, cohort analysis with configurable groupings, and Sankey plus supply-chain flow charts with filtering and tooltips.",
     actions: [
       { type: "ask", query: "Tell me about Custom Power BI Visuals", label: "Power BI visuals" },
       seeProjects,
@@ -184,7 +184,7 @@ export const TOPICS = [
     id: "projects",
     keywords: ["project", "projects", "portfolio work", "what has he built", "what have you built", "work", "built", "case study", "apps", "products"],
     answer:
-      "Twelve selected projects, grouped by where they were built.\n\nArgus Systems: Pulse QA (test automation), Load Testing Platform, Decision Pulse AI, and custom Power BI visuals.\n\nBI Hub Solution: a healthcare patient-provider app, and SchedAssist SaaS for clinic management.\n\nRamy Infotech: an e-commerce website.\n\nPersonal and other: this portfolio, a Doctor Management System, Question Game (Fake Answer Party), ChorKaun, and a currency converter.\n\nAsk me about any one of them and I'll go deeper.",
+      "Twelve selected projects, grouped by where they were built.\n\nArgus Systems: a healthcare patient-provider app, and SchedAssist SaaS for clinic management.\n\nBI Hub Solution: Pulse QA (test automation), Load Testing Platform, Decision Pulse AI, and custom Power BI visuals.\n\nRamy Infotech: an e-commerce website.\n\nGrappltech and personal: this portfolio, a Doctor Management System, Question Game (Fake Answer Party), ChorKaun, and a currency converter.\n\nAsk me about any one of them and I'll go deeper.",
     actions: [
       seeProjects,
       { type: "ask", query: "Tell me about Pulse QA", label: "Pulse QA" },
@@ -195,21 +195,21 @@ export const TOPICS = [
     id: "pulseqa",
     keywords: ["pulse qa", "pulseqa", "test platform", "test automation platform", "dnd-kit", "codemirror"],
     answer:
-      "Pulse QA is a test automation platform. He built the React front end for drag-and-drop test-case building and script editing (Material UI, dnd-kit, CodeMirror), paired with Java-based backend, web, and mobile execution engines. FastAPI and MongoDB sit in the stack; the platform is Dockerised and deployed on AWS ECS with Fargate.\n\nA chat-based AI assistant helps analyse test runs and surface corrective actions. It supports regression, smoke, and sanity suites across web and mobile, with parallel execution and CI/CD integration to reduce cycle time.",
+      "Pulse QA is a test automation platform built at BI Hub. He built the React, Redux, and Material UI front end for drag-and-drop test-case building and script editing (dnd-kit, CodeMirror), paired with a Java backend and web and mobile execution engines. AI features in Python (FastAPI) include a chat assistant that analyses test runs and suggests fixes, AI-generated reports after each run, and automatic project and table creation.\n\nIt supports regression, smoke, and sanity suites across web and mobile, with parallel execution and CI/CD integration, Dockerised and deployed on AWS ECS with Fargate.",
     actions: [seeProjects],
   },
   {
     id: "loadtesting",
     keywords: ["load testing project", "load testing platform", "loadtesting", "performance project", "katalon"],
     answer:
-      "The Load Testing Platform is a full-stack system (FastAPI, MongoDB, React/Vite, ApexCharts) to configure, run, and monitor load and UI tests from the browser. Locust scripts are auto-generated per project and run asynchronously with retry and stop controls. Metrics are parsed per endpoint and visualised on a reporting dashboard. Selenium and Katalon cover UI regression, smoke, and sanity checks. JWT handles users, projects, and invites; the app is hosted on AWS EC2 with credentials in Secrets Manager.",
+      "The Load Testing Platform is a full-stack system (Python FastAPI, MongoDB, React/Vite, ApexCharts) to configure, run, and monitor load and UI tests from the browser. Locust scripts are auto-generated per project and run asynchronously with retry and stop controls. Metrics are parsed per endpoint and visualised on a reporting dashboard. Selenium and Katalon cover UI regression, smoke, and sanity checks; JMeter sits alongside Locust. JWT handles users, projects, and invites; the app is hosted on AWS EC2 with credentials in Secrets Manager.",
     actions: [seeProjects],
   },
   {
     id: "decisionpulse",
     keywords: ["decision pulse", "decision pulse ai", "decisionpulse", "dashboard", "kpi", "self service", "embedded analytics", "bi"],
     answer:
-      "Decision Pulse AI is an analytics platform with a chat interface that generates charts and insights from natural language. Drag-and-drop dashboards sit on ML models that detect anomalies, trends, and outliers. It suggests KPIs from dataset schema and business domain, and embeds into other web apps through an iFrame or SDK. The AWS-hosted product and its embeds are protected with Cloudflare WAF and DDoS protection.\n\nIt's client work, so the repository is private — Avinash can walk through the architecture directly.",
+      "Decision Pulse AI is an analytics platform with a React chat interface, backed by Python (FastAPI) services and MongoDB, that generates charts and insights from natural-language queries. Drag-and-drop dashboards sit on ML models that detect anomalies, trends, and outliers. It suggests KPIs from dataset schema and business domain, and embeds into other web apps through an iFrame or SDK. The AWS-hosted product and its embeds are protected with Cloudflare WAF and DDoS protection.\n\nIt's client work, so the repository is private — Avinash can walk through the architecture directly.",
     actions: [seeContact, seeProjects],
   },
   {
@@ -237,14 +237,14 @@ export const TOPICS = [
     id: "ecommerce",
     keywords: ["e-commerce", "ecommerce", "e commerce", "online store", "shop", "csrf"],
     answer:
-      "At Ramy Infotech he built a responsive e-commerce website: landing, contact, thank-you, and career pages, plus shop and admin flows with user login sessions. Product image upload includes file-type checks; forms are protected against CSRF. JWT-protected CRUD APIs were implemented with Node.js, Express, MongoDB, and EJS, and tested in Postman.",
+      "At Ramy Infotech he built a responsive e-commerce website: landing, contact, thank-you, and career pages, plus shop and admin flows with user login sessions. Product image upload includes file-type checks; forms are protected against CSRF. Login-protected CRUD APIs were implemented with Node.js, Express, MongoDB, and EJS, and tested in Postman.",
     actions: [seeProjects],
   },
   {
     id: "portfolio-project",
     keywords: ["personal portfolio website", "this portfolio", "grappltech"],
     answer:
-      "This portfolio is itself a listed project: React, Vite, Tailwind CSS, Framer Motion, React Hook Form, Axios, and the Web Speech API, deployed to GitHub Pages. It has animated sections, smooth-scroll navigation, active-section tracking, a resume download, a validated contact form with a backup endpoint, and the in-browser assistant you're talking to — no external model calls.",
+      "This portfolio started as a one-month Grappltech project (certificate received) covering background, skills, and contact, then was expanded. Stack: React, Vite, Tailwind CSS, Framer Motion, React Hook Form, Axios, and the Web Speech API, deployed to GitHub Pages. It now has a typed headline, animated sections, a projects timeline, a validated contact form, and the in-browser assistant you're talking to — no external model calls.",
     actions: [{ type: "link", href: `${GITHUB}/portfolio`, label: "Source on GitHub" }],
   },
   {
@@ -285,7 +285,7 @@ export const TOPICS = [
     id: "personal-vs-pro",
     keywords: ["personal project", "personal projects", "side project", "own time", "hobby", "professional work", "client work", "company work"],
     answer:
-      "Professional work at Argus and BI Hub — Pulse QA, Load Testing, Decision Pulse AI, Power BI visuals, the healthcare app, and SchedAssist — was built in a commercial setting, so most of those repositories are private.\n\nPersonal projects include ChorKaun, Question Game, the Doctor Management System, the currency converter, and this portfolio. ChorKaun and Question Game are the best public code samples on GitHub.",
+      "Professional work at Argus (healthcare app, SchedAssist) and BI Hub (Pulse QA, Load Testing, Decision Pulse AI, Power BI visuals) was built in a commercial setting, so most of those repositories are private.\n\nThis portfolio began as a Grappltech project. Personal builds include ChorKaun, Question Game, the Doctor Management System, and the currency converter. ChorKaun and Question Game are the best public code samples on GitHub.",
     actions: [
       seeProjects,
       { type: "link", href: GITHUB, label: "Browse GitHub" },

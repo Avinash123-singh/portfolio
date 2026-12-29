@@ -7,22 +7,34 @@ import { getSectionColor } from "../theme/sectionColors";
 
 const projects = [
   {
+    title: "Healthcare App",
+    description:
+      "A patient-provider communication platform for secure messaging, appointment scheduling, and operational coordination across web and mobile. REST APIs in Node.js and Python sit on PostgreSQL, containerised and deployed on AWS ECS with Fargate and EC2 behind a load balancer, with horizontal auto-scaling for peak traffic. Stripe consultation payments use PaymentIntents and webhook confirmation; Lambda, SNS, and SES handle scheduling and notifications with retries and structured logging. Patient data is protected with Secrets Manager, CloudFront signed URLs, Cloudflare WAF, and role-based authentication. CI/CD includes security gates and code-quality checks.",
+    tech: ["Node.js", "Python", "React", "PostgreSQL", "Stripe", "Redis", "AWS", "Cloudflare", "CI/CD"],
+  },
+  {
+    title: "SchedAssist SaaS",
+    description:
+      "An end-to-end clinic management portal with live appointment scheduling, automated WhatsApp/SMS reminders, dynamic per-clinic theming, and chatbot workflows that lifted administrative productivity by 40%. Real-time booking includes slot availability and double-booking prevention. Reminders use scheduled background jobs with delivery-status webhooks and retry handling. Stripe subscription billing covers plan activation, failed payments, and cancellations. Chatbot workflows handle booking, rescheduling, and FAQs on Node.js REST APIs with Redis caching, deployed on AWS with CI/CD.",
+    tech: ["React", "Node.js", "PostgreSQL", "Redis", "Stripe", "WhatsApp", "SMS", "AWS"],
+  },
+  {
     title: "Pulse QA",
     description:
-      "A test automation platform with a React front end for drag-and-drop test-case building and script editing, paired with Java-based backend, web, and mobile execution engines. A chat-based AI assistant analyses test runs and surfaces corrective actions. It supports regression, smoke, and sanity suites across web and mobile, with parallel execution and CI/CD integration to cut cycle time, containerised with Docker and deployed on AWS ECS with Fargate.",
-    tech: ["React", "Material UI", "dnd-kit", "CodeMirror", "FastAPI", "Java", "MongoDB", "Docker", "AWS"],
+      "A test automation platform with a React, Redux, and Material UI front end for drag-and-drop test-case building and script editing (dnd-kit, CodeMirror), paired with a Java backend and web and mobile execution engines. AI features in Python (FastAPI) include a chat assistant that analyses test runs and suggests fixes, plus AI-generated reports after each run and automatic project and table creation to cut manual setup. It supports regression, smoke, and sanity suites across web and mobile, with parallel execution and CI/CD integration, containerised with Docker and deployed on AWS ECS with Fargate.",
+    tech: ["React", "Redux", "Material UI", "dnd-kit", "CodeMirror", "Java", "Python", "FastAPI", "MongoDB", "Docker", "AWS"],
   },
   {
     title: "Load Testing Platform",
     description:
-      "A full-stack platform to configure, run, and monitor load and UI tests from the browser. It auto-generates Locust scripts per project and runs them asynchronously with retry and stop controls, then parses per-endpoint metrics — request and failure counts, response times, requests/sec — into MongoDB for an ApexCharts reporting dashboard. Selenium- and Katalon-driven UI testing covers regression, smoke, and sanity checks, with JWT-based user, project, and invite management on AWS EC2 and Secrets Manager.",
-    tech: ["FastAPI", "MongoDB", "React", "Vite", "ApexCharts", "Locust", "Selenium", "Katalon", "JWT", "AWS"],
+      "A full-stack platform to configure, run, and monitor load and UI tests from the browser. Python (FastAPI) auto-generates Locust scripts per project and runs them asynchronously with retry and stop controls, then parses per-endpoint metrics — request and failure counts, min/median/average/max response time, requests/sec — into MongoDB for an ApexCharts reporting dashboard. Selenium- and Katalon-driven UI testing covers regression, smoke, and sanity checks, with JWT-based user, project, and invite management on AWS EC2 and Secrets Manager. JMeter sits alongside Locust in the load toolkit.",
+    tech: ["Python", "FastAPI", "MongoDB", "React", "Vite", "ApexCharts", "Locust", "JMeter", "Selenium", "Katalon", "JWT", "AWS"],
   },
   {
     title: "Decision Pulse AI",
     description:
-      "An AI-powered analytics product with a chat interface that generates charts and insights from data using natural language. Drag-and-drop dashboards sit on top of ML models that detect anomalies, trends, and outliers. It suggests relevant KPIs from the dataset schema and business domain, embeds into other web apps through an iFrame or SDK, and is protected on AWS with Cloudflare WAF and DDoS protection.",
-    tech: ["AI/ML", "NLP", "iFrame/SDK", "AWS", "Cloudflare"],
+      "An AI-powered analytics product with a React chat interface, backed by Python (FastAPI) services and MongoDB, that generates charts and insights from natural-language queries. Drag-and-drop dashboards sit on ML models that detect anomalies, trends, and outliers. It suggests relevant KPIs from the dataset schema and business domain, embeds into other web apps through an iFrame or SDK, and is protected on AWS with Cloudflare WAF and DDoS protection.",
+    tech: ["React", "Python", "FastAPI", "MongoDB", "AI/ML", "iFrame/SDK", "AWS", "Cloudflare"],
   },
   {
     title: "Custom Power BI Visuals",
@@ -31,28 +43,16 @@ const projects = [
     tech: ["TypeScript", "D3.js", "Power BI Visuals API"],
   },
   {
-    title: "Healthcare App",
-    description:
-      "A patient-provider communication platform for secure messaging, appointment scheduling, and operational coordination across web and mobile. REST APIs in Node.js and Python sit on PostgreSQL, containerised and deployed on AWS ECS with Fargate and EC2 behind a load balancer. Stripe consultation payments use PaymentIntents and webhooks; Lambda, SNS, and SES handle scheduling and notifications. Patient data is protected with Secrets Manager, CloudFront signed URLs, Cloudflare WAF, and role-based authentication.",
-    tech: ["Node.js", "Python", "React", "PostgreSQL", "Stripe", "Redis", "AWS", "Cloudflare"],
-  },
-  {
-    title: "SchedAssist SaaS",
-    description:
-      "An end-to-end clinic management portal with live appointment scheduling, automated WhatsApp/SMS reminders, dynamic per-clinic theming, and chatbot workflows that lifted administrative productivity by 40%. Real-time booking prevents double-booking; Stripe subscription billing handles plan activation, failed payments, and cancellations through webhooks. Node.js REST APIs with Redis caching, deployed on AWS with CI/CD.",
-    tech: ["React", "Node.js", "PostgreSQL", "Redis", "Stripe", "WhatsApp", "SMS", "AWS"],
-  },
-  {
     title: "E-commerce Website",
     description:
-      "A responsive online store covering landing, contact, thank-you, and career pages, plus shop and admin flows with user login sessions. Product image upload includes file-type checks, forms are protected against CSRF, and JWT-protected CRUD APIs were built in Node.js, Express, and MongoDB and tested in Postman.",
-    tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "MongoDB", "EJS", "JWT"],
+      "A responsive online store covering landing, contact, thank-you, and career pages, plus shop and admin flows with user login sessions. Product image upload includes file-type checks, forms are protected against CSRF, and login-protected CRUD APIs were built in Node.js, Express, and MongoDB and tested in Postman.",
+    tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "MongoDB", "EJS", "Postman"],
   },
   {
     title: "Personal Portfolio",
     description:
-      "This site — a responsive single-page portfolio with animated sections, smooth-scroll navigation, and a resume download. An in-browser assistant answers questions about the work from a custom knowledge base, with optional spoken replies and microphone input through the Web Speech API. The contact form is validated, with a backup submission endpoint, and the site is deployed to GitHub Pages.",
-    tech: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Web Speech API", "GitHub Pages"],
+      "This site — first built as a one-month Grappltech project (certificate received) to present background, skills, and contact details, then expanded. A responsive single-page layout with a typed headline, smooth-scroll navigation, animated sections, a projects timeline, a validated React Hook Form and Axios contact flow, and an in-browser assistant with Web Speech API voice support. Deployed to GitHub Pages.",
+    tech: ["React", "Vite", "Tailwind CSS", "Framer Motion", "React Hook Form", "Web Speech API", "GitHub Pages"],
   },
   {
     title: "Doctor Management System",
